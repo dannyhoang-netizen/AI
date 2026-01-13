@@ -1,0 +1,13 @@
+{
+  "workflow_id": "05696965-e321-4b8f-85c6-2bf4c4d84530",
+  "status": "pending",
+  "start_time": "2026-01-13T17:26:28.285942",
+  "elapsed_ms": 0,
+  "completed_steps": [],
+  "pending_steps": [],
+  "context": {
+    "saved_key": "saved_value"
+  },
+  "results": {},
+  "created_at": "2026-01-13T17:26:28.285962"
+}
