@@ -1,0 +1,17 @@
+{
+  "workflow_id": "10b76fdb-ebe5-48c8-b00a-403fc59dcff7",
+  "status": "pending",
+  "start_time": "2026-01-13T17:29:10.813091",
+  "elapsed_ms": 0,
+  "completed_steps": [
+    {
+      "name": "idempotent_task",
+      "result": "idempotent",
+      "timestamp": "2026-01-13T17:29:10.813078"
+    }
+  ],
+  "pending_steps": [],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T17:29:10.813103"
+}
