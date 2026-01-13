@@ -1,0 +1,17 @@
+{
+  "workflow_id": "a150168c-081f-473c-a4bd-2755a752e949",
+  "status": "pending",
+  "start_time": "2026-01-13T17:26:23.003185",
+  "elapsed_ms": 0,
+  "completed_steps": [
+    {
+      "name": "commit_task",
+      "result": "commit",
+      "timestamp": "2026-01-13T17:26:23.003172"
+    }
+  ],
+  "pending_steps": [],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T17:26:23.003195"
+}
