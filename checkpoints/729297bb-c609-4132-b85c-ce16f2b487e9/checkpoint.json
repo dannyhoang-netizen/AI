@@ -1,7 +1,7 @@
 {
   "workflow_id": "729297bb-c609-4132-b85c-ce16f2b487e9",
   "status": "complete",
-  "start_time": "2026-01-13T15:16:40.408699",
+  "start_time": "2026-01-13T15:16:40.533160",
   "elapsed_ms": 1,
   "completed_steps": [
     {
@@ -13,10 +13,20 @@
       "name": "step_two",
       "result": "two",
       "timestamp": "2026-01-13T15:16:40.409670"
+    },
+    {
+      "name": "step_one",
+      "result": "one",
+      "timestamp": "2026-01-13T15:16:40.533988"
+    },
+    {
+      "name": "step_two",
+      "result": "two",
+      "timestamp": "2026-01-13T15:16:40.534010"
     }
   ],
   "pending_steps": [],
   "context": {},
   "results": {},
-  "created_at": "2026-01-13T15:16:40.410345"
+  "created_at": "2026-01-13T15:16:40.534623"
 }
