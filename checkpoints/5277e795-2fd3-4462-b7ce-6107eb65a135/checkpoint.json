@@ -1,0 +1,17 @@
+{
+  "workflow_id": "5277e795-2fd3-4462-b7ce-6107eb65a135",
+  "status": "pending",
+  "start_time": "2026-01-13T21:28:54.021614",
+  "elapsed_ms": 0,
+  "completed_steps": [
+    {
+      "name": "persist_task",
+      "result": "persisted",
+      "timestamp": "2026-01-13T21:28:54.021593"
+    }
+  ],
+  "pending_steps": [],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T21:28:54.021639"
+}
