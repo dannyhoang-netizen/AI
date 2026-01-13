@@ -1,0 +1,17 @@
+{
+  "workflow_id": "946f5eed-3b12-49ad-81b1-486ef0a47f82",
+  "status": "pending",
+  "start_time": "2026-01-13T15:16:39.915173",
+  "elapsed_ms": 0,
+  "completed_steps": [
+    {
+      "name": "step",
+      "result": "done",
+      "timestamp": "2026-01-13T15:16:39.915157"
+    }
+  ],
+  "pending_steps": [],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T15:16:39.915188"
+}
