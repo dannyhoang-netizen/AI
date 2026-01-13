@@ -1,0 +1,15 @@
+{
+  "workflow_id": "2761d26c-e847-4857-b178-f66cc1cbb941",
+  "status": "partial",
+  "start_time": "2026-01-13T21:31:46.566581",
+  "elapsed_ms": 104,
+  "completed_steps": [],
+  "pending_steps": [
+    {
+      "name": "slow_task"
+    }
+  ],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T21:31:46.671346"
+}
