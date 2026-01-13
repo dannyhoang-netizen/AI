@@ -1,0 +1,17 @@
+{
+  "workflow_id": "cd3e92c2-7929-4ba6-82ef-8ccf08561252",
+  "status": "complete",
+  "start_time": "2026-01-13T21:41:14.190768",
+  "elapsed_ms": 1,
+  "completed_steps": [
+    {
+      "name": "resumeable_task",
+      "result": "resumed_success",
+      "timestamp": "2026-01-13T21:41:14.191496"
+    }
+  ],
+  "pending_steps": [],
+  "context": {},
+  "results": {},
+  "created_at": "2026-01-13T21:41:14.192011"
+}
