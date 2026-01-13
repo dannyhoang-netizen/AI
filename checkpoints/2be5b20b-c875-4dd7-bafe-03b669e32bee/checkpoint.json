@@ -1,17 +1,22 @@
 {
   "workflow_id": "2be5b20b-c875-4dd7-bafe-03b669e32bee",
   "status": "complete",
-  "start_time": "2026-01-13T21:28:59.271882",
+  "start_time": "2026-01-13T21:28:59.480566",
   "elapsed_ms": 1,
   "completed_steps": [
     {
       "name": "resumeable_task",
       "result": "resumed_success",
       "timestamp": "2026-01-13T21:28:59.272889"
+    },
+    {
+      "name": "resumeable_task",
+      "result": "resumed_success",
+      "timestamp": "2026-01-13T21:28:59.481615"
     }
   ],
   "pending_steps": [],
   "context": {},
   "results": {},
-  "created_at": "2026-01-13T21:28:59.273512"
+  "created_at": "2026-01-13T21:28:59.482261"
 }
