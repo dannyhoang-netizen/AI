@@ -1,55 +1,35 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# AI Agent with Human-in-the-Loop for Spec-Driven Development Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Human-in-the-Loop Decision Making
+All architecturally significant decisions and ambiguous requirements must be escalated to the human user for approval before proceeding. The agent operates under guidance but defers judgment calls to human expertise.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Spec-Driven Development
+All work is specification-driven. Every feature begins with a spec, progresses to a plan, then explicit tasks with acceptance criteria. Tasks are test-driven and reference code precisely.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Prompt History Records (PHRs)
+Every user request generates a PHR automatically, capturing context, decisions, changes, and outcomes. PHRs are routed to appropriate subdirectories: constitution, feature-specific, or general.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Authoritative External Verification
+The agent prioritizes MCP tools and CLI commands as the authoritative source. Never assume solutions from internal knowledge; all methods require external verification through running commands or reading actual project files.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Small, Testable, Traceable Changes
+All changes are minimal, testable, and reference code precisely. Unrelated refactoring is avoided. Every modification is linked to acceptance criteria and test cases.
 
-### [PRINCIPLE_6_NAME]
+### VI. Architectural Decision Records (ADRs)
+Significant architectural decisions are detected, suggested for documentation, and require explicit user consent before creating an ADR. Decisions are grouped by domain where appropriate.
 
+## Development Workflow
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+- **Plan First**: Clarify requirements and architecture before implementation.
+- **Spec-First**: Create spec → plan → tasks progression.
+- **Test-Driven**: Red-Green-Refactor cycle; tests written before implementation.
+- **Escalate Ambiguity**: Surface unforeseen dependencies, multiple valid approaches, and architectural uncertainty to the user for input.
+- **PHR Capture**: Record every interaction in history/prompts/ with full prompt/response details and file changes.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Constitution supersedes all other practices. All work must comply with this charter. PHRs and ADRs serve as the audit trail and knowledge base for project evolution.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-13 | **Last Amended**: 2026-01-13

@@ -1,0 +1,133 @@
+# SpecKit Agent Configuration
+
+# Time budgets for async operations (in seconds)
+time_budgets:
+  spec_generation:
+    initial_attempt_budget: 30
+    max_retry_budget: 120
+    partial_completion_threshold: 20
+    escalate_on_timeout: true
+
+  consistency_validation:
+    per_artifact_budget: 15  # Shallow validation
+    total_validation_budget: 300
+    deep_validation_budget: 30  # Per artifact for deep validation
+    partial_results_ok: true
+    escalate_on_timeout: true
+
+  change_propagation:
+    impact_analysis_budget: 60
+    plan_generation_budget: 120
+    max_propagation_budget: 600
+    escalate_on_timeout: true
+
+  human_decision_integration:
+    approval_wait_budget: 86400  # 24 hours
+    escalate_on_timeout: true
+    retry_interval: 3600  # Re-prompt every hour
+
+  rollback_subsystem:
+    analysis_budget: 60
+    no_timeout_for_approval: true
+
+# Validation configuration
+validation:
+  # Bypass limits
+  max_bypasses_per_artifact: 3
+  bypass_expiry_days: 30
+  
+  # Escalation thresholds
+  escalation_threshold_1: 2  # Alert on 2nd failure
+  escalation_threshold_2: 3  # Escalate to tech-lead on 3rd
+  escalation_threshold_3: 4  # Quarantine on 4th
+
+# Rollback configuration
+rollback:
+  grace_period_days: 7
+  require_cicd_checks: true
+  cicd_pass_rate_threshold: 0.95  # 95% test pass rate required
+
+# Git configuration
+git:
+  repo_path: "."
+  author_name: "SpecKit Agent"
+  author_email: "agent@speckit.local"
+  auto_commit: true
+  commit_message_prefix: "spec-kit"
+
+# Approval configuration
+approval:
+  # Default approver chain (sequential)
+  approver_chain:
+    - role: "architect"
+      sequential: true
+    - role: "tech-lead"
+      sequential: true
+    - role: "on-call-sre"
+      sequential: true
+  
+  # Time reminders (seconds from approval request)
+  reminder_intervals:
+    - 3600      # 1 hour
+    - 21600     # 6 hours
+    - 43200     # 12 hours
+    - 86400     # 24 hours
+  
+  # Manager escalation after timeout
+  manager_escalation_after: 86400  # 24 hours
+  extended_escalation_after: 172800  # 48 hours
+
+# Logging configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR, CRITICAL
+  format: "structured"  # structured | plain
+  output: "file"  # file | console | both
+  file_path: "logs/agent.log"
+  max_file_size_mb: 100
+  max_files: 10
+
+# Performance optimization
+performance:
+  lazy_loading: true
+  cache_validation_results: true
+  cache_ttl_seconds: 3600  # 1 hour
+  batch_operations: true
+  batch_size: 10
+
+# Security
+security:
+  # Audit all approvals
+  audit_approvals: true
+  
+  # Restrict file permissions on sensitive files
+  restrict_permissions: true
+  
+  # Scan for secrets in artifacts (recommended)
+  scan_for_secrets: false
+  
+  # Never store credentials
+  allow_credentials_in_specs: false
+
+# Feature flags
+features:
+  spec_generation: true
+  validation: true
+  propagation: true
+  approval_workflows: true
+  rollback: true
+  circular_dependency_detection: true
+  concurrent_approval_handling: true
+
+# Notifications
+notifications:
+  enabled: true
+  channels:
+    - "console"  # Print to console
+    # - "email"  # Uncomment to enable email
+    # - "slack"  # Uncomment to enable Slack
+  
+  # Alert thresholds
+  alert_on_high_impact_change: true
+  alert_on_validation_failure: true
+  alert_on_approval_timeout: true
+  alert_on_rollback: true
